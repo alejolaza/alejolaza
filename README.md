@@ -116,8 +116,7 @@ Resultado: Contribuí a la evaluación de la calidad de la aplicación mediante 
 
 Skills: Android Studio | Jira | Pruebas manuales
 
-🔗Link del proyecto: Tareas https://docs.google.com/spreadsheets/d/1oCVfQ5aElbqmqJx2u-caXrRpUyoUnLK6/edit?usp=sharing&ouid=103743849441743061968&rtpof=true&sd=true Informes de error: https://alejolaza1.atlassian.net/jira/software/projects/SPRIN/boards/34?jql=&atlOrigin=eyJpIjoiZmVmN2U3NWI2M2VmNDg3Zjg2M2FiMjY1MzU3ZGIyODEiLCJwIjoiaiJ9 <img width="457" height="377" alt="Captura de pantalla 2026-06-27 222152" src="https://github.com/user-attachments/assets/ba59b0fd-b416-47d9-89f3-d678307f934d" />
-
+🔗Link del proyecto: Tareas https://docs.google.com/spreadsheets/d/1oCVfQ5aElbqmqJx2u-caXrRpUyoUnLK6/edit?usp=sharing&ouid=103743849441743061968&rtpof=true&sd=true Informes de error: https://alejolaza1.atlassian.net/jira/software/projects/SPRIN/boards/34?jql=&atlOrigin=eyJpIjoiZmVmN2U3NWI2M2VmNDg3Zjg2M2FiMjY1MzU3ZGIyODEiLCJwIjoiaiJ9 
 
 **Pruebas manuales de API en Urban Grocers**
 

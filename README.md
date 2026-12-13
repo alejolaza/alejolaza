@@ -39,6 +39,85 @@
 
 ## Echa un vistazo a mis proyectos 
 
+Automatización de pruebas End-to-End en Urban Routes
+
+<img width="950" height="494" alt="Captura de pantalla 2026-09-16 192931" src="https://github.com/user-attachments/assets/3537e9cd-5629-4375-afd3-60cb20728bea" />
+
+Problema: Validar de forma automatizada el flujo completo de pedido de un taxi en Urban Routes, desde la configuración de la ruta hasta la aparición del modal de búsqueda de conductor.
+
+Qué hice:
+
+▪️Desarrollé pruebas automatizadas con Python, Selenium WebDriver y Pytest que cubren 8 escenarios del flujo: dirección de origen y destino, tarifa Comfort, registro del teléfono, agregado de tarjeta con código de confirmación por SMS, mensaje para el conductor, manta y pañuelos, helados y modal de búsqueda de taxi.
+
+▪️Apliqué el patrón Page Object Model para separar la interacción con la interfaz de las pruebas y sus aserciones.
+
+▪️Documenté el proyecto y las instrucciones de instalación y ejecución.
+
+Resultado: Automaticé un flujo de usuario que comprende múltiples funcionalidades e interacciones entre componentes, permitiendo validar su integración y reducir la dependencia de comprobaciones manuales repetitivas.
+
+Skills: Python | Selenium WebDriver | Pytest | Page Object Model | PyCharm | Git | GitHub
+
+🔗Link del proyecto: https://github.com/alejolaza/qa-project-Urban-Routes-es
+
+Automatización de pruebas de API en Urban Grocers
+
+<img width="954" height="499" alt="Captura de pantalla 2026-08-08 185944" src="https://github.com/user-attachments/assets/b14cbd7e-0441-4ebe-a651-1fc8cc453259" />
+
+Problema: Verificar de forma automática que la API de Urban Grocers cree kits personalizados según su documentación.
+
+Qué hice:
+
+▪️Desarrollé pruebas automatizadas de API con Python, Pytest y Requests, validando la creación de kits personalizados mediante una lista de comprobación para el campo name.
+
+▪️Implementé pruebas para los métodos HTTP GET, POST, PUT y DELETE, verificando códigos de estado y respuestas según la documentación de la API.
+
+▪️Organicé el proyecto en módulos y documenté los procedimientos de ejecución.
+
+Resultado: Automaticé las validaciones de los endpoints y estructuré un conjunto de pruebas reutilizable, facilitando la detección de comportamientos inesperados y la ejecución de futuras regresiones.
+
+Skills: Python | Pytest | Requests | PyCharm | Git | GitHub
+
+🔗Link del proyecto: https://github.com/alejolaza/api_stand_tests
+
+Análisis de logs y consultas SQL
+
+<img width="285" height="245" alt="Captura de pantalla 2026-07-20 121445" src="https://github.com/user-attachments/assets/c3295d27-c7fa-411d-b3a3-ea8facdcb44b" />
+
+Problema: Investigar incidencias de una aplicación de taxis mediante el análisis de logs y consultas a su base de datos.
+
+Qué hice:
+
+▪️Realicé ejercicios prácticos de análisis y filtrado de logs mediante comandos de consola en Cygwin, identificando solicitudes y clasificando errores HTTP 400 y 500.
+
+▪️Utilicé SQL y PostgreSQL para consultar, filtrar y analizar datos de una aplicación de taxis, aplicando funciones de agregación, JOIN, HAVING y CASE.
+
+Resultado: Fortalecí mis habilidades de análisis técnico y diagnóstico de información, adquiriendo herramientas para investigar incidencias mediante logs y consultas a bases de datos.
+
+Skills: Cygwin | SQL | PostgreSQL
+
+🔗Link del proyecto:
+
+Pruebas de aplicación móvil Urban Lunch
+
+<img width="457" height="377" alt="Captura de pantalla 2026-06-27 222152" src="https://github.com/user-attachments/assets/c7cedc91-ced6-4f5d-9111-0b1b36076ee6" />
+
+Problema: Validar las funcionalidades de la aplicación móvil Urban Lunch a partir de sus requisitos.
+
+Qué hice:
+
+▪️Realicé pruebas funcionales analizando requisitos y diseñando listas de comprobación para validar las funcionalidades de la aplicación.
+
+▪️Ejecuté pruebas manuales en un emulador de Android Studio, verificando el comportamiento de la aplicación en diferentes escenarios y condiciones de uso.
+
+▪️Documenté los resultados y registré los defectos encontrados mediante informes de errores en Jira.
+
+Resultado: Contribuí a la evaluación de la calidad de la aplicación mediante la identificación y documentación de defectos, facilitando al equipo de desarrollo información para su corrección.
+
+Skills: Android Studio | Jira | Pruebas manuales
+
+🔗Link del proyecto: Tareas https://docs.google.com/spreadsheets/d/1oCVfQ5aElbqmqJx2u-caXrRpUyoUnLK6/edit?usp=sharing&ouid=103743849441743061968&rtpof=true&sd=true Informes de error: https://alejolaza1.atlassian.net/jira/software/projects/SPRIN/boards/34?jql=&atlOrigin=eyJpIjoiZmVmN2U3NWI2M2VmNDg3Zjg2M2FiMjY1MzU3ZGIyODEiLCJwIjoiaiJ9 <img width="457" height="377" alt="Captura de pantalla 2026-06-27 222152" src="https://github.com/user-attachments/assets/ba59b0fd-b416-47d9-89f3-d678307f934d" />
+
+
 **Pruebas manuales de API en Urban Grocers**
 
 <img width="1074" height="737" alt="Captura de pantalla 2026-06-02 223705" src="https://github.com/user-attachments/assets/9ce61c2c-b2a5-44df-8e10-2fcc8322a14a" />

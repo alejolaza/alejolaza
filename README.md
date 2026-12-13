@@ -5,7 +5,8 @@
 
 --> 
 
- ![Banner](banner_github_alejandro_laza.png)
+<img width="1500" height="500" alt="banner_github_alejandro_laza" src="https://github.com/user-attachments/assets/d5e72072-3a75-4aec-b4e3-a273db4991e3" />
+
 
 🔭 QA Tester Junior, apasionado por la gestión de defectos y el diseño y ejecución de casos de prueba. Busco contribuir al desarrollo de productos de alta calidad que ofrezcan una excelente experiencia a los usuarios.
 
